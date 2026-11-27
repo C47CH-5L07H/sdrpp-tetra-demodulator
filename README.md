@@ -51,3 +51,5 @@ Usage:
   4.  If the channel is unencrypted, just wait for the voice activity and listen to it!
 
  
+
+Rebuild trigger for personal fork.
